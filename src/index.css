@@ -33,7 +33,7 @@ body {
 }
  
 .button {
-  @apply text-white bg-green px-4 py-2 rounded-lg font-bold hover:bg-[var(--secondary)] hover:border-[var(--secondary)] transition-[1s]  
+  @apply text-white px-4 py-2 rounded-lg font-bold bg-[var(--secondary)] hover:border-[var(--secondary)] transition-[1s]  
 }
 .button-white {
   @apply button !bg-white !text-black !border-2 !border-black hover:bg-[var(--primary)]  hover:border-[var(--secondary)] hover:text-white 

@@ -24,7 +24,7 @@ function Header() {
           {/* Logo */}
           <div className="flex items-center space-x-4">
             {/* <span className="block text-2xl font-bold text-gray-800"> */}
-            <Link to='/' className="text-green text-[24px] font-semibold">
+            <Link to='/' className="text-green-dark text-[24px] font-semibold">
               {/* <img className="max-w-[230px] w-[230px]" src='/logo.png'/> */}
               BlueHaloHealth
             </Link>
@@ -42,7 +42,7 @@ function Header() {
           </ul>
 
           <div className="flex items-center space-x-4">
-            <Button title={"Book Free Consultation"} className={`button`} />
+            <Button title={"Book Free Consultation"} className={`button bg-green-dark`} />
           </div>
 
 

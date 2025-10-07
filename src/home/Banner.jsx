@@ -12,11 +12,11 @@ export default function Banner() {
            className="absolute inset-0 w-full h-full object-cover z-[-1]"
       />
       <div className="absolute top-1/2 left-[40%] transform -translate-x-1/2 -translate-y-1/2">
-        <Heading className=" !text-white" heading1={"Empowering Families Through"} heading2={" Expert Therapy  & Support  "} content={"Individualized programs for children, teens, and adults with developmental or behavioral challenges. "}/>
+        <Heading className="!text-white !font-[700] !text-6xl pb-2" heading1={"Empowering Families Through"} heading2={" Expert Therapy  & Support  "} content={"Individualized programs for children, teens, and adults with developmental or behavioral challenges. "}/>
          <div className="flex items-center space-x-4 mt-4 pt-4">
               <Button title={"Book Free Consultation"} className={`button`}/>
               <Button title={"Explore Our Services"} className={`button-white`}/>
-        </div>
+         </div>
       </div>
     </div>
     </section>

@@ -2,7 +2,7 @@ import React from 'react'
 
 function Icon({icon}) {
   return (
-    <div className='p-1 shrink-0 '>
+    <div className='flex justify-center  '>
         {icon}
     </div>
   )
